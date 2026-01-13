@@ -31,6 +31,7 @@ while game_is_on:
     if snake.head.distance(food) < 15:
         food.refresh() # Add new food object in random location
         scoreboard.update_score() # Increase score by 1
+        snake.extend()
 
     # Detect collision with wall
     if snake.head.xcor() > 280 or snake.head.xcor() < -280 or snake.head.ycor() > 280 or snake.head.ycor() < -280:
